@@ -13,6 +13,9 @@ yolo-detect-web/
 └── README.md
 ```
 
+## Demo Video Link 
+https://youtu.be/wF6stGAcJfs?si=bw29OZEFgz0H6xig
+
 ## Requirements
 
 ```bash
